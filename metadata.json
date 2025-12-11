@@ -1,0 +1,7 @@
+{
+  "name": "Aether Morph",
+  "description": "A futuristic 3D particle system exploring mathematical morphology with seamless geometric transitions.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
